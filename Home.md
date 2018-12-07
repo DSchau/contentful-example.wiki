@@ -1,0 +1,30 @@
+# Gatsby Days (Contentful Demo)
+
+## Demos
+
+### Pushing a change to Contentful
+
+This will kick off a [netlify deploy][netlify] as well as a trigger of the Gatsby Preview webook, which will re-build the [preview][gatsby-preview].
+
+This will illustrate the speed in which Gatsby Preview can re-build upon change, which is effectively instant. Netlify has to re-build the whole site on any change, because it doesn't have the necessary context about the build process nor content model.
+
+### Pushing a change to Github
+
+If a master push, both Gatsby Preview and Netlify will re-build.
+
+If working in a branch, deploy previews for Netlify will be automatically generated (open a PR to see the comment, status).
+
+For examples, see [this PR](https://github.com/DSchau/contentful-example/pull/1
+https://github.com/DSchau/contentful-example/pull/1)
+
+## Links
+
+- [Gatsby Days Preview][gatsby-preview]
+- [Github][github]
+- [Netlify][netlify]
+- [Contentful][contentful]
+
+[github]: https://github.com/DSchau/contentful-example
+[contentful]: https://app.contentful.com/spaces/rtgk2rc43dxx/entries?id=mn3qaA8BmvNf7fEj&contentTypeHidden=false&order.fieldId=updatedAt&order.direction=descending&displayedFieldIds=updatedAt&displayedFieldIds=author
+[netlify]: https://app.netlify.com/sites/gatsby-days-demo/deploys
+[gatsby-preview]: https://gatsby-days-demo.gtsb.io
