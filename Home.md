@@ -2,6 +2,8 @@
 
 ## Demos
 
+It's important to note that these demos are intentionally simplified. A more real-world application built with Contentful + Gatsby would take quite a bit longer to build and illustrate some of the differences between Gatsby Preview and Netlify, e.g. a site with thousands of pages.
+
 ### Pushing a change to Contentful
 
 This will kick off a [netlify deploy][netlify] as well as a trigger of the Gatsby Preview webook, which will re-build the [preview][gatsby-preview].
