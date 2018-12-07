@@ -16,6 +16,16 @@ If working in a branch, deploy previews for Netlify will be automatically genera
 
 For an example of a Netlify deploy preview, see [this PR](https://github.com/DSchau/contentful-example/pull/1)
 
+## Something went wrong
+
+Oh no! Probably an aberration, but if so, try some of the following:
+
+- `kubectl get pods | grep gatsby-days | cut -d' ' -f1 | xargs kubectl logs $1 -f`
+    - This will tail logs from the gatsby-days pod to your console
+- `kubectl get pods | grep gatsby-days | cut -d' ' -f1 | xargs kubectl delete pod $1`
+    - This will kill the pod, and restart another pod
+    - Only use this as a final resort
+
 ## Links
 
 - [Gatsby Days Preview][gatsby-preview]
