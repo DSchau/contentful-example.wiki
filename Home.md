@@ -14,8 +14,7 @@ If a master push, both Gatsby Preview and Netlify will re-build.
 
 If working in a branch, deploy previews for Netlify will be automatically generated (open a PR to see the comment, status).
 
-For examples, see [this PR](https://github.com/DSchau/contentful-example/pull/1
-https://github.com/DSchau/contentful-example/pull/1)
+For examples, see [this PR](https://github.com/DSchau/contentful-example/pull/1)
 
 ## Links
 
