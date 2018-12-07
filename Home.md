@@ -26,4 +26,4 @@ For examples, see [this PR](https://github.com/DSchau/contentful-example/pull/1)
 [github]: https://github.com/DSchau/contentful-example
 [contentful]: https://app.contentful.com/spaces/rtgk2rc43dxx/entries?id=mn3qaA8BmvNf7fEj&contentTypeHidden=false&order.fieldId=updatedAt&order.direction=descending&displayedFieldIds=updatedAt&displayedFieldIds=author
 [netlify]: https://app.netlify.com/sites/gatsby-days-demo/deploys
-[gatsby-preview]: https://gatsby-days-demo.gtsb.io
+[gatsby-preview]: https://gatsby-days-demo-preview.gtsb.io/
